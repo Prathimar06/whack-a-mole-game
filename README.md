@@ -3,7 +3,7 @@
 Reaction game in Embedded C. An LED lights up; press the matching button within 1.5 s.
 Score and misses show on a 16x2 LCD. Game ends after 5 misses.
 
-![Schematic](images/schematic.png)
+![Schematic](images/image.png)
 
 ## Tools
 Embedded C, Keil uVision, Proteus 8
